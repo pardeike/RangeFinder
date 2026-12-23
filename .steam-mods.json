@@ -1,0 +1,44 @@
+{
+  "$schema": "https://raw.githubusercontent.com/pardeike/steam-mods/main/schemas/mod-project.schema.json",
+  "schemaVersion": 1,
+  "mod": {
+    "name": "Range Finder",
+    "fileName": "RangeFinder",
+    "packageId": "brrainz.rangefinder",
+    "version": "2.6.2.0",
+    "rimworldVersion": "1.7",
+    "requiredDlc": []
+  },
+  "dependencies": {
+    "Krafs.Rimworld.Ref": "1.7.5021-unstable",
+    "Lib.Harmony.Ref": "3.0.0-rc.8",
+    "Brrainz.RimWorld.CrossPromotion": "1.1.2",
+    "TaskPubliciser": "1.0.3"
+  },
+  "deployment": {
+    "pairedBridgeTools": false,
+    "gabsGame": "rimworld",
+    "gabsProfile": "",
+    "order": [
+      "brrainz.harmony_steam",
+      "brrainz.rimbridgeserver",
+      "ludeon.rimworld",
+      "brrainz.rangefinder"
+    ]
+  },
+  "packaging": {
+    "archiveRoot": "flat"
+  },
+  "artwork": {
+    "preview": {
+      "path": "About/Preview.png",
+      "width": 640,
+      "height": 358
+    },
+    "icon": {
+      "path": "About/ModIcon.png",
+      "width": 64,
+      "height": 64
+    }
+  }
+}
